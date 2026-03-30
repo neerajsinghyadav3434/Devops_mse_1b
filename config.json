@@ -1,0 +1,18 @@
+{
+    "app": {
+        "name": "MyApp",
+        "version": "1.0.0",
+        "environment": "development"
+    },
+    "database": {
+        "host": "localhost",
+        "port": 5432,
+        "username": "admin",
+        "password": "password",
+        "name": "myapp_db"
+    },
+    "server": {
+        "port": 3000,
+        "timeout": 30000
+    }
+}
